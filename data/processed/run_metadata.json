@@ -1,6 +1,6 @@
 {
   "pipeline_version": "0.1.0",
-  "generated_at_utc": "2026-11-23T22:38:31.584726+00:00",
+  "generated_at_utc": "2026-12-01T00:03:45.926182+00:00",
   "latest_market_date": "2026-10-31",
   "latest_complete_factor_date": "2026-10-31",
   "universe": [
@@ -84,7 +84,7 @@
     },
     "data_quality.csv": {
       "rows": 29,
-      "sha256": "a3cdae8225e9ca11b5b3cd6d03c43afa2a49b1c6573bf371f3121a0b7c0dad5a"
+      "sha256": "6938a98cd798ae575dac749666b842b29c5a40274829b071de3cb5469e007c52"
     }
   }
 }
