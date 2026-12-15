@@ -1,26 +1,26 @@
 {
   "xru": {
     "url": "https://data.bis.org/static/bulk/WS_XRU_csv_flat.zip",
-    "etag": "W/\"9e1628-1a251c0557c\"",
-    "last_modified": "Mon, 07 Dec 2026 18:24:49 GMT",
-    "downloaded_at_utc": "2026-12-08T00:31:28.036299+00:00",
-    "checked_at_utc": "2026-12-08T00:31:28.036318+00:00",
-    "bytes": 10360360
+    "etag": "W/\"9e5281-1a265a0dca7\"",
+    "last_modified": "Fri, 11 Dec 2026 15:02:50 GMT",
+    "downloaded_at_utc": "2026-12-15T08:38:41.574468+00:00",
+    "checked_at_utc": "2026-12-15T08:38:41.574488+00:00",
+    "bytes": 10375809
   },
   "eer": {
     "url": "https://data.bis.org/static/bulk/WS_EER_csv_flat.zip",
-    "etag": "W/\"65710d-1a251bffcfb\"",
-    "last_modified": "Mon, 07 Dec 2026 18:24:26 GMT",
-    "downloaded_at_utc": "2026-12-08T00:31:30.180932+00:00",
-    "checked_at_utc": "2026-12-08T00:31:30.180962+00:00",
-    "bytes": 6648077
+    "etag": "W/\"657e87-1a265a044e9\"",
+    "last_modified": "Fri, 11 Dec 2026 15:02:11 GMT",
+    "downloaded_at_utc": "2026-12-15T08:39:00.468553+00:00",
+    "checked_at_utc": "2026-12-15T08:39:00.468574+00:00",
+    "bytes": 6651527
   },
   "policy": {
     "url": "https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip",
-    "etag": "W/\"3f59d3-1a251bfe36e\"",
-    "last_modified": "Mon, 07 Dec 2026 18:24:19 GMT",
-    "downloaded_at_utc": "2026-12-08T00:31:31.867693+00:00",
-    "checked_at_utc": "2026-12-08T00:31:31.867712+00:00",
-    "bytes": 4151763
+    "etag": "W/\"3f57bf-1a2659fd384\"",
+    "last_modified": "Fri, 11 Dec 2026 15:01:42 GMT",
+    "downloaded_at_utc": "2026-12-15T08:39:47.006922+00:00",
+    "checked_at_utc": "2026-12-15T08:39:47.006945+00:00",
+    "bytes": 4151231
   }
 }

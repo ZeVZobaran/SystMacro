@@ -1,6 +1,6 @@
 {
   "pipeline_version": "0.1.0",
-  "generated_at_utc": "2026-12-08T00:31:59.321900+00:00",
+  "generated_at_utc": "2026-12-15T08:40:11.712166+00:00",
   "latest_market_date": "2026-11-30",
   "latest_complete_factor_date": "2026-11-30",
   "universe": [
@@ -51,40 +51,40 @@
   ],
   "files": {
     "market_panel.csv": {
-      "rows": 11106,
-      "sha256": "1f6f14f48a8b6951d4e9f99694982cc49cd55c2b8e412467669b8450955cd22c"
+      "rows": 11107,
+      "sha256": "871f3d497af42c795201f76333e16dea819e8b54e3676bc5c6b9f091c50684f4"
     },
     "currency_panel.csv": {
       "rows": 11107,
-      "sha256": "295f7e9296319cf64f97bff9d066947dd068b13a113dde0f37a3e06ee3edc11a"
+      "sha256": "0601705d245ef57f7d038c51e099f823f64767e83844aff82c17d522ee0b62a8"
     },
     "factor_returns.csv": {
       "rows": 383,
-      "sha256": "d786a359caa4772f0c35450042c365d09d611c6deed6b1b303ef5222eca82ecf"
+      "sha256": "69660a3164a641d9a29e54ae5019d40578ad401560eaf0377ff6b154710cb238"
     },
     "factor_weights.csv": {
-      "rows": 28865,
-      "sha256": "e3055f7b8aa51817c89357e8c4f32b3e86a0f34fbdb7a5eff0e23de9aaade135"
+      "rows": 28866,
+      "sha256": "9aa98fdb5b1f6ebb94ed28fc7db5675c7038b092f6c84b9b1550e747c130869c"
     },
     "factor_loadings.csv": {
       "rows": 29,
-      "sha256": "14261f249e8718551ac5a89a807f4517e9f7d473e8e12cae2901114fd6d51aa2"
+      "sha256": "d071ab1651056ab49d446bed1e7b2666536202fe0eebdadcba5bb46bd7386376"
     },
     "rolling_loadings.csv": {
-      "rows": 7277,
-      "sha256": "a69494321a61f83834672538c1be8dc36830b401425673cb52ad6908e833e1d3"
+      "rows": 7278,
+      "sha256": "52a069bdfee9e96970d5cf4259c9ea11a7068d6d31ea61e45fb437fe3849fa58"
     },
     "factor_forecasts.csv": {
       "rows": 48,
-      "sha256": "a7d98d98d7dad790d34212815ae1cce9bf99817476f18e603208957970c7259f"
+      "sha256": "fa84126dae579980cb80118c4ef896ff5d3754c10c144a3dfef08dc347a7a159"
     },
     "factor_performance.csv": {
       "rows": 4,
-      "sha256": "24059d13eabcf48ec1b8551ca81ef74a656c5b3b45dd8a103d43fd6f68448c4f"
+      "sha256": "3aa3da39916df4eca27333fd7f24975a52e0e21a7154e3cf055ce0d0dcd2fe45"
     },
     "data_quality.csv": {
       "rows": 29,
-      "sha256": "9c457940124a5618c73acdf80ddd824fb53263a970aa72e69776134b4b844750"
+      "sha256": "bfc15926b265801e326b77c53082d9c176f51b354f3bdf1d81fbd137473dbc5e"
     }
   }
 }
